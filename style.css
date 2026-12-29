@@ -1,0 +1,63 @@
+body{
+    background-color:darkblue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+
+.loginform{
+    width:500px;
+    margin:250px auto;
+    background-color:rgba(0,0,0,0.3);
+    color:white;
+    padding:10px;
+    font-size:30px;
+    border-radius:10px;
+}
+
+.loginform h3{
+    text-align:center;
+    color:magenta;
+}
+
+.txlabel{
+    display:block;
+}
+
+.input input{
+    width:100%;
+    font-size:1.2em;
+    border:1px solid rgb(0, 0, 132);
+    box-shadow:2px;
+    border-radius:10px;
+    padding:10px 10px;
+    margin:5px 0px 15px;
+    box-sizing:border-box;
+    color:black;
+
+}
+
+input:focus{
+    background-color:rgb(145, 218, 255)
+}
+
+.btn{
+    text-align:center;
+    
+}
+button{
+    background-color:rgb(0, 102, 205);
+    font-size:30px;
+    color:white;
+    margin-top:20px;
+    margin-bottom:20px;
+    padding:15px 25px;
+    border-radius:10px;
+    border:1px solid black;
+    box-shadow:2px;
+  
+}
+
+.radio input{ 
+    accent-color:rgb(0, 102, 205);
+    transform:scale(1.5);
+}
